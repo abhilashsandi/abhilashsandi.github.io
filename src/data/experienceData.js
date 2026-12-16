@@ -1,10 +1,17 @@
 export const experienceData = [
-     {
+    {
+        id: 0,
+        company: 'Verizon (Frontier Communications), Irving, TX',
+        jobtitle: 'Full Stack Engineer Lead',
+        startYear: 'Oct 2026',
+        endYear: 'Present'
+    },
+    {
         id: 1,
         company: 'Goosehead Insurance, Westlake, TX',
         jobtitle: 'Senior Software Engineer',
         startYear: 'Oct 2025',
-        endYear: 'Present'
+        endYear: 'Sep 2026'
     },
     {
         id: 2,
